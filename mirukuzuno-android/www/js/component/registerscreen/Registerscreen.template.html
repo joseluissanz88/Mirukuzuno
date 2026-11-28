@@ -1,0 +1,32 @@
+<div class="d-flex justify-content-center">
+    <form>
+        <div class="mb-3">
+            <label for="txtemail" class="form-label">Email: </label>
+            <input id="txtemail" type="email" value="" maxlength="50" class="form-control" placeholder="Email" required>
+        </div>
+        <div class="mb-3">
+            <label for="txtpassword" class="form-label">Password: </label>
+            <input id="txtpassword" type="password" value="" maxlength="15" class="form-control" placeholder="Password" required pattern="[\w]{8,15}">
+        </div>
+
+        <div class="mb-3">
+            <label for="txtrepassword" class="form-label">Re Password: </label>
+            <input id="txtrepassword" type="password" value="" maxlength="15" class="form-control" placeholder="Re Password" required pattern="[\w]{8,15}">
+        </div>
+
+        <div class="mb-3">
+            <label for="txtname" class="form-label">Name: </label>
+            <input id="txtname" type="text" value="" maxlength="50" class="form-control" placeholder="Name" required pattern="[\w ]{3,50}">
+        </div>
+
+
+        <div class="mb-3">
+            <label for="txtlastname" class="form-label">Last Name: </label>
+            <input id="txtlastname" type="text" value="" maxlength="50" class="form-control" placeholder="Last Name" required pattern="[\w ]{3,50}">
+        </div>
+
+        <button id="btnregister" type="button" class="btn btn-primary">Register</button>
+        <button id="btnlogin" type="button" class="btn btn-light">Login</button>
+      
+    </form>
+</div>

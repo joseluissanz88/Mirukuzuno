@@ -1,0 +1,74 @@
+<a href="#" id="btnconfig"><img src="/js/component/configapp/Configapp.png" alt="Config" class="img-fluid"></a>
+<div class="text-center">
+  <strong>Config</strong>
+</div>
+
+<div id="layerconfig" class="d-none modal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Config</h5>
+        <button id="btnconfigclose" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="formprofile">
+
+
+          <fieldset>
+            <legend>General</legend>
+
+
+            <div class="mb-3">
+              <label for="txtencryptationkey" class="form-label">Encryptation Key: </label>
+              <input id="txtencryptationkey" type="text" value="" maxlength="50" class="form-control"
+                placeholder="Encryptation Key" required pattern="[\w ]{3,50}">
+            </div>
+
+          </fieldset>
+
+          <fieldset>
+            <legend>Conect Bluetooth Device</legend>
+            <div class="mb-3">
+
+              <button id="btnconfigdetectbluetooth" type="button">Detect Bluetooth Device</button>
+
+            </div>
+          </fieldset>
+          <!--<fieldset>
+            <legend>Voice</legend>
+            <div class="mb-3">
+              <label for="chkconfigactivespeach" class="form-label">Active Speach: </label>
+              <input id="chkconfigactivespeach" type="checkbox" value="1">
+            </div>
+
+
+            <div class="mb-3">
+              <label for="txtconfigactivephrase" class="form-label">Active Alert Phrase: </label>
+              <input id="txtconfigactivephrase" type="text" value="" maxlength="50" class="form-control"
+                placeholder="Active Alert Phrase" required pattern="[\w ]{3,50}">
+            </div>
+
+
+            <div class="mb-3">
+              <label for="txtconfigdeactivephrase" class="form-label">Deactive Alert Phrase: </label>
+              <input id="txtconfigdeactivephrase" type="text" value="" maxlength="50" class="form-control"
+                placeholder="Deactive Alert Phrase" required pattern="[\w ]{3,50}">
+            </div>
+
+
+
+          </fieldset>
+        -->
+
+
+
+          <div>
+            <button id="btnconfigclose2" type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button id="btnconfigsave" type="button" class="btn btn-primary">Save changes</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

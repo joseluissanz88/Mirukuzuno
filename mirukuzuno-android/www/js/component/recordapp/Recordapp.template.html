@@ -1,0 +1,30 @@
+<a href="#" id="btnrecord"><img src="/js/component/recordapp/Recordapp.png" alt="Record" class="img-fluid"></a>
+<div class="text-center">
+  <strong>Record</strong>
+</div>
+
+<div id="layerrecord" class="d-none modal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Record</h5>
+        <button id="btnrecordclose" type="button" class="btn-close" data-bs-dismiss="modal"
+          aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="formrecord">
+
+
+          <div class="mb-3">
+            <label for="slcrecorddate" class="form-label">Date Record: </label>
+            <select id="slcrecorddate" class="form-control"></select>
+          </div>
+          <div>
+            <button id="btnrecordplay" type="button" class="btn btn-primary">Play</button>
+            <button id="btnrecordreload" type="button" class="btn btn-secondary">Reload</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

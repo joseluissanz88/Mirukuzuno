@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <!--<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *; img-src 'self' data: content:;">-->
+        <meta name="format-detection" content="telephone=no">
+        <meta name="msapplication-tap-highlight" content="no">
+        <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+        <meta name="color-scheme" content="light dark">
+        <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/index.css">
+        <title>Mirukuzuno</title>
+    </head>
+    <body>
+
+        <header>
+            <h1 class="text-center">Mirukuzuno</h1>
+        </header>
+
+        <div id="main">
+
+            <login-screen></login-screen>
+        </div>
+        <script src="cordova.js"></script>
+        <script src="vendor/sweetalert2/dist/sweetalert2.all.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="js/service/AppConst.service.js"></script>                
+        <script src="js/service/TemplateLoader.service.js"></script>
+        <script src="js/service/Timer.Interface.js"></script>                 
+        <script src="js/service/Login.service.js"></script> 
+        <script src="js/service/User.service.js"></script>    
+        <script src="js/service/Guards.service.js"></script>  
+        <script src="js/service/Mobile.service.js"></script>  
+        <script src="js/service/VictimRecord.service.js"></script>   
+        <script src="js/service/Alert.service.js"></script>  
+        <script src="js/service/Timer.Service.js"></script>  
+        <script src="js/service/MobileMessenger.service.js"></script>  
+        <script src="js/service/SMSMessenger.service.js"></script>
+        <script src="js/service/MobileMessengerFactory.js"></script>            
+        <script src="js/service/workers/TimerWorker.js"></script> 
+        <script src="js/service/Location.service.js"></script>  
+        <script src="js/service/Cron.service.js"></script>  
+        <script src="js/service/Battery.service.js"></script> 
+        <script src="js/service/DialCaller.service.js"></script> 
+        <script src="js/service/DeadManButton.service.js"></script>
+        <script src="js/service/DeadManButtonImpl.service.js"></script>
+        <script src="js/service/DeadManButtonFactory.js"></script>
+        <script src="js/service/SpechToText.service.js"></script>
+        <script src="js/service/AudioClip.service.js"></script>
+        <script src="js/service/CaptureAudio.service.js"></script>
+        <script src="js/service/ForensicEncryptation.service.js"></script>
+        <script src="js/service/IndexedDBCRUD.service.js"></script>
+        <script src="js/component/loginscreen/Loginscreen.component.js"></script>        
+        <script src="js/component/registerscreen/Registerscreen.component.js"></script>
+        <script src="js/component/mainscreen/Mainscreen.component.js"></script>   
+        <script src="js/component/logoutapp/Logoutapp.component.js"></script>         
+        <script src="js/component/profileapp/Profileapp.component.js"></script>   
+        <script src="js/component/guardsapp/Guardsapp.component.js"></script>     
+        <script src="js/component/manualalertapp/ManualAlertapp.component.js"></script>
+        <script src="js/component/recordapp/Recordapp.component.js"></script>
+        <script src="js/component/configapp/Configapp.component.js"></script>
+        <script src="js/component/dialogs/Dialogs.component.js"></script>    
+        <script src="js/dto/AuthUserDTO.js"></script>      
+        <script src="js/dto/UserDTO.js"></script>      
+        <script src="js/dto/RoleDTO.js"></script>  
+        <script src="vendor/crypto-js/crypto-js.js"></script>  
+        <script src="js/index.js"></script>
+    </body>
+</html>

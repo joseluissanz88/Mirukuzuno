@@ -1,0 +1,69 @@
+<a href="#" id="btnguards"><img src="/js/component/guardsapp/Guardsapp.png" alt="Guards" class="img-fluid"></a>
+<div class="text-center">
+  <strong>Guards</strong>
+</div>
+
+<div id="layerguards" class="d-none modal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Guards</h5>
+        <button id="btnguardsclose" type="button" class="btn-close" data-bs-dismiss="modal"
+          aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="formprofile">
+          <fieldset>
+            <legend>Guards</legend>
+
+            <div id="layerguardsselection">
+              <div class="mb-3">
+                <label for="slcguards" class="form-label">Guards: </label>
+                <select id="slcguards"class="form-control" placeholder="Guards">
+                </select>
+              </div>
+              <div>
+                <button id="btnguardsadd" type="button" class="btn btn-primary">Add</button>
+                <button id="btnguardsedit" type="button" class="btn btn-primary" disabled>Edit</button>
+                <button id="btnguardsremove" type="button" class="btn btn-primary" disabled>Remove</button>
+              </div>
+            </div>
+
+            <div id="layerguardsdata" class="d-none">
+
+              <div class="mb-3">
+                <label for="txtguardsname" class="form-label">Name: </label>
+                <input id="txtguardsname" type="text" value="" maxlength="50" class="form-control" placeholder="Name"
+                  required pattern="[\w ]{3,50}">
+              </div>
+
+              <div class="mb-3">
+                <label for="txtguardsemail" class="form-label">Email: </label>
+                <input id="txtguardsemail" type="email" value="" maxlength="50" class="form-control" placeholder="Email"
+                 required>
+              </div>
+
+
+              <div class="mb-3">
+                <label for="txtguardsphonenumber" class="form-label">Mobile Phone Number: </label>
+                <input id="txtguardsphonenumber" type="text" value="" maxlength="15" class="form-control"
+                  placeholder="Mobile Phone Number" required pattern="[\d]{5,15}">
+              </div>
+
+              <div>
+                <button id="btnguardsclose2" type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button id="btnguardssave" type="button" class="btn btn-primary">Save changes</button>
+              </div>
+
+            </div>
+          </fieldset>
+
+   
+
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>

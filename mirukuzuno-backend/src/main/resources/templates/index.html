@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+	<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+	<link rel="stylesheet" href="css/index.css">
+	<title>Mirukuzuno</title>
+</head>
+
+<body>
+
+	<header>
+		<h1 class="text-center">Mirukuzuno</h1>
+	</header>
+
+	<div class="row">
+
+		<div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+			<header>
+				<h2 class="text-center">Localización</h2>
+			</header>
+
+			<div class="d-flex justify-content-center">
+				<form>
+					<div>
+
+						<label for="date" class="form-label">Fecha de localización</label>
+						<input id="date" type="date" class="form-control">
+						<button id="show" type="button" class="my-2 btn btn-primary">Mostrar</button>
+					</div>
+
+				</form>
+			</div>
+
+			<div id="map" class="mx-2">
+
+			</div>
+
+
+		</div>
+
+		<div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+
+			<header>
+				<h2 class="text-center">Grabaciones</h2>
+			</header>
+
+			<div class="d-flex justify-content-center">
+				<form>
+					<div>
+
+						<label for="encryptationkey" class="form-label">Clave de encriptación</label>
+						<input id="encryptationkey" type="text" class="form-control">
+
+					</div>
+
+					<div class="my-2">
+
+						<label for="records" class="form-label">Grabaciones por fecha</label>
+						<select id="records" class="form-control"></select>
+					</div>
+					<button id="play" type="button" class="my-3 btn btn-primary">Reproducir</button>
+					<button id="reload" type="button" class="my-3 btn btn-secondary">Recargar</button>
+
+				</form>
+			</div>
+		</div>
+
+
+
+
+
+	</div>
+
+	<script src="vendor/sweetalert2/dist/sweetalert2.all.min.js"></script>
+	<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+	<script src="vendor/crypto-js/crypto-js.js"></script>
+	<script src="vendor/leaflet/leaflet.js"></script>
+	<script src="js/service/AppConst.service.js"></script>
+	<script src="js/service/GuardCoordinate.service.js"></script>
+	<script src="js/service/GuardRecord.service.js"></script>
+	<script src="js/service/AudioClip.service.js"></script>
+	<script src="js/service/ForensicEncryptation.service.js"></script>
+	<script src="js/service/Dialogs.service.js"></script>
+	<script src="js/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<a href="#" id="btnprofile"><img src="/js/component/profileapp/Profileapp.png" alt="Profile" class="img-fluid"></a>
+<div class="text-center">
+  <strong>Profile</strong>
+</div>
+
+<div id="layerprofile" class="d-none modal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Profile</h5>
+        <button id="btnprofileclose" type="button" class="btn-close" data-bs-dismiss="modal"
+          aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="formprofile">
+          <fieldset>
+            <legend>Personal information</legend>
+            <div class="mb-3">
+              <label for="txtprofileemail" class="form-label">Email: </label>
+              <input id="txtprofileemail" type="email" value="" maxlength="50" class="form-control" placeholder="Email"
+                disabled >
+            </div>
+            <div class="mb-3">
+              <label for="txtprofilepassword" class="form-label">Password: </label>
+              <input id="txtprofilepassword" type="password" value="" maxlength="15" class="form-control"
+                placeholder="Password" required pattern="[\w]{8,15}">
+            </div>
+
+            <div class="mb-3">
+              <label for="txtprofilerepassword" class="form-label">Re Password: </label>
+              <input id="txtprofilerepassword" type="password" value="" maxlength="15" class="form-control"
+                placeholder="Re Password" required pattern="[\w]{8,15}">
+            </div>
+
+            <div class="mb-3">
+              <label for="txtprofilename" class="form-label">Name: </label>
+              <input id="txtprofilename" type="text" value="" maxlength="50" class="form-control" placeholder="Name"
+                required pattern="[\w ]{3,50}">
+            </div>
+
+
+            <div class="mb-3">
+              <label for="txtprofilelastname" class="form-label">Last Name: </label>
+              <input id="txtprofilelastname" type="text" value="" maxlength="50" class="form-control"
+                placeholder="Last Name" required pattern="[\w ]{3,50}">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Mobile information</legend>
+
+
+            <div class="mb-3">
+              <label for="txtprofilephonenumber" class="form-label">Mobile Phone Number: </label>
+              <input id="txtprofilephonenumber" type="text" value="" maxlength="15" class="form-control"
+                placeholder="Mobile Phone Number" required pattern="[\d]{5,15}">
+            </div>
+
+
+            <div class="mb-3">
+              <label for="txtprofilepinok" class="form-label">Pin OK: </label>
+              <input id="txtprofilepinok" type="text" value="" maxlength="8" class="form-control" placeholder="Pin Ok"
+                required pattern="[\d]{4,8}">
+            </div>
+
+            <div class="mb-3">
+              <label for="txtprofilepinfail" class="form-label">Pin Fail: </label>
+              <input id="txtprofilepinfail" type="text" value="" maxlength="8" class="form-control"
+                placeholder="Pin Fail" required pattern="[\d]{4,8}">
+            </div>
+
+          </fieldset>
+      <div>
+        <button id="btnprofileclose2" type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button id="btnprofilesave" type="button" class="btn btn-primary">Save changes</button>
+      </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

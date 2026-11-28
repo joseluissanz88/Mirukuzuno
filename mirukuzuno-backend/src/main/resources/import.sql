@@ -1,0 +1,12 @@
+INSERT INTO public.roles(id,name) VALUES (1,'ROLE_ADMIN');
+INSERT INTO public.roles(id,name) VALUES (2,'ROLE_VICTIM');
+INSERT INTO public.users(id,email,password,role_id) VALUES (1,'joseluissanz2022@gmail.com','$2a$10$3ZHNq.z4qPapwCOI4YOLruFVRA7PVYPc1d5F5U4wxweSGJMgQM3Xu',1);
+INSERT INTO public.admins(id,name,lastname) VALUES (1,'JOSE LUIS','SANZ SERRANO');
+INSERT INTO public.configs(id,key,data) VALUES (1,'COR_URLS','http://localhost,https://localhost');
+INSERT INTO public.configs(id,key,data) VALUES (2,'COR_METHODS','GET,POST,PUT,DELETE,OPTIONS');
+INSERT INTO public.configs(id,key,data) VALUES (3,'MAIL_HOST_ADDRESS','smtp.gmail.com');
+INSERT INTO public.configs(id,key,data) VALUES (4,'MAIL_HOST_PORT','587');
+INSERT INTO public.configs(id,key,data) VALUES (5,'MAIL_HOST_USERNAME','joseluissanz2022@gmail.com');
+INSERT INTO public.configs(id,key,data) VALUES (6,'MAIL_HOST_PASSWORD','jerrnxbselrnyuch');
+INSERT INTO public.configs(id,key,data) VALUES (7,'MAIL_HOST_AUTH','true');
+INSERT INTO public.configs(id,key,data) VALUES (8,'MAIL_HOST_TLS','true');
